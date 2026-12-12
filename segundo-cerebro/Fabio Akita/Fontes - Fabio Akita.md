@@ -1,38 +1,32 @@
 ---
 tipo: fontes
 tags: [fontes, fabio-akita]
+atualizado: 2026-12-12
 ---
 # Fontes: Fabio Akita
 
-> Estas notas foram montadas a partir de trechos e resumos encontrados em busca na web (dez/2026), não de transcrições completas. Confira os detalhes nos originais.
+Página dedicada ao blog, com a linha do tempo completa: [[Blog Akita On Rails]]
 
-## Blog (akitaonrails.com)
-Página dedicada: [[Blog Akita On Rails]]
+## Lidos na íntegra (12/12/2026)
+- [LLMs + Agentes = competente o suficiente](https://akitaonrails.com/2026/10/12/llms-agentes-competente-o-suficiente/)
+- [Do Zero à Pós-Produção em 1 Semana](https://akitaonrails.com/2026/02/20/do-zero-a-pos-producao-em-1-semana-como-usar-ia-em-projetos-de-verdade-bastidores-do-the-m-akita-chronicles/)
+- [Dicas e Toolkit de IA do Akita](https://akitaonrails.com/2026/05/24/dicas-e-toolkit-de-ia-do-akita-ai-jail-ai-memory-ai-usagebar/)
+- [Hot take: Harness, Loop, Graph Engineering](https://akitaonrails.com/2026/08/18/hot-take-harness-loop-engineering-graph-engineering-sao-bullshit/)
+- [37 Days of Vibe Coding Immersion](https://akitaonrails.com/en/2026/03/05/37-days-of-vibe-coding-immersion-conclusions-on-business-models/)
+- [Auto-publiquei meu livro](https://akitaonrails.com/2026/10/13/auto-publiquei-meu-proprio-livro-ebook-competente-o-suficiente/) (introdução)
+- [AI Lair](https://ailair.akitaonrails.com) e [IA e estudantes](https://ailair.akitaonrails.com/students/)
 
-- [Dicas e Toolkit de IA do Akita: ai-jail, ai-memory, ai-usagebar (24/05/2026)](https://akitaonrails.com/2026/05/24/dicas-e-toolkit-de-ia-do-akita-ai-jail-ai-memory-ai-usagebar/)
-- [ai-memory: memória de longo prazo e auto-aprendizado (16/06/2026)](https://akitaonrails.com/2026/06/16/ai-memory-memoria-longo-prazo-karpathy-wiki-auto-aprendizado-hermes-projetos/)
-- [From Zero to Post-Production in 1 Week (20/02/2026)](https://akitaonrails.com/en/2026/02/20/zero-to-post-production-in-1-week-using-ai-on-real-projects-behind-the-m-akita-chronicles/)
-- [Vibe Code: From Zero to Production in 6 Days (16/02/2026)](https://akitaonrails.com/en/2026/02/16/vibe-code-zero-to-production-in-6-days-the-m-akita-chronicles/)
-- [RANT: Did Akita Bend Over for AI?? (24/02/2026)](https://akitaonrails.com/en/2026/02/24/rant-akita-caved-to-ai/)
-- [37 Days of Vibe Coding Immersion: Business Models (05/03/2026)](https://akitaonrails.com/en/2026/03/05/37-days-of-vibe-coding-immersion-conclusions-on-business-models/)
-- [My First Vibe Code Failure and How I Fixed It (05/03/2026)](https://akitaonrails.com/en/2026/03/05/my-first-vibe-code-failure-frank-yomik/)
-- [Rant: Will LLMs Evolve Forever? (01/05/2025)](https://akitaonrails.com/en/2025/05/01/rant-llms-will-evolve-forever-demystifying-llms-in-programming/)
-- [Akitando #142: Entendendo como o ChatGPT funciona (19/06/2023)](https://akitaonrails.com/2023/06/19/akitando-142-entendendo-como-chatgpt-funciona-rodando-sua-propria-ia/)
-- [Tag Vibe Coding](https://akitaonrails.com/tags/vibe-coding/) · [Tag LLMs](https://akitaonrails.com/tags/llms/) · [IA e estudantes](https://ailair.akitaonrails.com/students/)
+## Livro
+- [Competente o Suficiente](https://ailair.akitaonrails.com/pt-br/book/) · [repositório](https://github.com/akitaonrails/ai-book-2026)
 
-## Vídeos e podcasts
+## Podcasts (ele não faz mais vídeos próprios)
 - [Flow #588 (14/04/2026, ~4h44)](https://open.spotify.com/episode/0LKShG1G727HpK5TY2CoXE): como a IA mudou em um ano, empregos, a melhor IA para programar
 - Flow #663 (15/10/2026, ~4h17): IA e programação na prática
-- [A IA substituirá os programadores?](https://www.youtube.com/watch?v=R6y6v28y1xE)
-- ["Se preparem para sair desses trabalhos"](https://www.youtube.com/watch?v=a8YJZPxhI-g)
-- [O método Fabio Akita para programar com IA](https://www.youtube.com/watch?v=cWY7iBafw7I)
+- A lista que ele recomenda: https://ailair.akitaonrails.com/podcasts/
 
-## Fontes de terceiros
-- [Akita e o Anti Vibe Coding (TabNews)](https://www.tabnews.com.br/jhrick/akita-e-o-anti-vibe-coding)
-- [Newsletter M.Akita Chronicles #5](https://blog.themakitachronicles.com/newsletters/2026/03/09/)
+## Vídeos antigos (Akitando, arquivo)
+- [Akitando #142: Entendendo como o ChatGPT funciona (2023)](https://akitaonrails.com/2023/06/19/akitando-142-entendendo-como-chatgpt-funciona-rodando-sua-propria-ia/)
+- Transcrições do canal: https://akitaonrails.com/akitando/
 
-## Para assistir ou ler na íntegra (prioridade)
-- [ ] O método Fabio Akita para programar com IA
-- [ ] Flow #588
-- [ ] Post do toolkit (ai-jail, ai-memory, ai-usagebar)
-- [ ] 37 dias de imersão
+## Código dele
+- github.com/akitaonrails: ai-jail, ai-memory, ai-usagebar, ghpending, llm-coding-benchmark, projetos frank-*
