@@ -17,6 +17,7 @@ Programador brasileiro veterano, autor do blog **Akita On Rails** e do canal **A
 - [[Limites dos LLMs segundo Akita]]: o que a IA é e o que ela não é
 - [[IA, carreira e negócios segundo Akita]]: empregos, juniores, dados exclusivos
 - [[Akita aplicado ao agente Instagram]]: como usar isso no nosso projeto
+- [[Blog Akita On Rails]]: o blog dele, com a linha do tempo dos posts sobre IA
 - [[Fontes - Fabio Akita]]: vídeos, posts e o que falta assistir
 
 ## Frase-resumo

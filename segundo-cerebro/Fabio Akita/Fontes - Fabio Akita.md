@@ -7,6 +7,8 @@ tags: [fontes, fabio-akita]
 > Estas notas foram montadas a partir de trechos e resumos encontrados em busca na web (dez/2026), não de transcrições completas. Confira os detalhes nos originais.
 
 ## Blog (akitaonrails.com)
+Página dedicada: [[Blog Akita On Rails]]
+
 - [Dicas e Toolkit de IA do Akita: ai-jail, ai-memory, ai-usagebar (24/05/2026)](https://akitaonrails.com/2026/05/24/dicas-e-toolkit-de-ia-do-akita-ai-jail-ai-memory-ai-usagebar/)
 - [ai-memory: memória de longo prazo e auto-aprendizado (16/06/2026)](https://akitaonrails.com/2026/06/16/ai-memory-memoria-longo-prazo-karpathy-wiki-auto-aprendizado-hermes-projetos/)
 - [From Zero to Post-Production in 1 Week (20/02/2026)](https://akitaonrails.com/en/2026/02/20/zero-to-post-production-in-1-week-using-ai-on-real-projects-behind-the-m-akita-chronicles/)
